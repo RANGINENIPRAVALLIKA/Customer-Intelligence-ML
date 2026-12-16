@@ -242,6 +242,31 @@ Anurag University, Hyderabad
 
 GitHub: https://github.com/RANGINENIPRAVALLIKA
 
+
 ---
+
+## 📊 Project Visualizations
+
+### 1. Monthly Revenue Trend
+![Monthly Revenue Trend](01_monthly_revenue.png)
+
+### 2. RFM Customer Distribution
+![RFM Distribution](02_rfm_distribution.png)
+
+### 3. Customer Segmentation Using K-Means
+![Customer Segmentation](03_customer_segmentation.png)
+
+### 4. RFM Cluster Comparison
+![Cluster Comparison](04_cluster_comparison.png)
+
+### 5. 90-Day Repeat Purchase Distribution
+![Repeat Purchase Distribution](05_repeat_purchase_distribution.png)
+
+### 6. Model Performance Comparison
+![Model Comparison](06_model_comparison.png)
+
+### 7. Random Forest Feature Importance
+![Feature Importance](07_feature_importance.png)
+
 
 *This project was developed as an applied Machine Learning project focused on customer analytics, customer segmentation, and predictive purchase behavior.*
