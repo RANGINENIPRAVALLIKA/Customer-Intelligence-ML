@@ -268,5 +268,44 @@ GitHub: https://github.com/RANGINENIPRAVALLIKA
 ### 7. Random Forest Feature Importance
 ![Feature Importance](07_feature_importance.png)
 
-
 *This project was developed as an applied Machine Learning project focused on customer analytics, customer segmentation, and predictive purchase behavior.*
+
+## 📈 Chronological Model Validation
+
+To evaluate how well the models generalize to future customer behavior, chronological validation was implemented instead of relying only on a random train-test split.
+
+**Validation approach:**
+- Training customer history: Up to March 31, 2011.
+- Training target window: Following 90 days.
+- Validation customer history: Up to June 30, 2011.
+- Validation target window: Following 90 days.
+- Validation period: July 1 – September 28, 2011.
+
+### Model Performance
+
+| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Logistic Regression | 73.95% | 59.84% | 71.39% | 65.11% | 81.22% |
+| Random Forest | 77.54% | 70.19% | 59.15% | 64.20% | 81.09% |
+
+### Key Findings
+
+- Random Forest achieved the highest accuracy and precision.
+- Logistic Regression achieved higher recall, F1-score and ROC-AUC.
+- Logistic Regression identified a greater proportion of actual repeat purchasers.
+- The results demonstrate the value of evaluating customer predictions on a later time period.
+
+### Dashboard
+
+![Customer Intelligence Dashboard](customer_intelligence_dashboard.png)
+
+### Validation Artifacts
+
+The `chronological_validation` folder contains:
+- Customer-level prediction results.
+- Validation audit dataset.
+- Model comparison results.
+- Trained Logistic Regression and Random Forest models.
+- Feature scaler and model feature names.
+
+**Note:** This is a single chronological holdout evaluation. Further testing across multiple time periods is recommended before real-world deployment.
